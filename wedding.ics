@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//veroniqueandgrant.com//Wedding//EN
+BEGIN:VEVENT
+UID:welcome@veroniqueandgrant.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270620T000000Z
+DTEND:20270620T040000Z
+SUMMARY:Véronique & Grant's welcome party
+LOCATION:SCP Redmond Hotel\, 521 SW 6th St\, Redmond\, OR 97756
+DESCRIPTION:Drinks and bites. Stop by any time between 5 and 9 pm.
+END:VEVENT
+BEGIN:VEVENT
+UID:wedding@veroniqueandgrant.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270620T230000Z
+DTEND:20270621T040000Z
+SUMMARY:Véronique & Grant's wedding
+LOCATION:Terrebonne Lavender\, 9300 NE 31st St\, Terrebonne\, OR 97760
+DESCRIPTION:Guests arrive at 4 pm. The ceremony starts at 4:30 pm. The shuttle leaves SCP Redmond Hotel at 3:30 pm. Party until 2:30 am at Annex Sports Bar.
+END:VEVENT
+END:VCALENDAR
