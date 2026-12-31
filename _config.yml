@@ -1,0 +1,1 @@
+exclude: [README.md, apps-script, tests]

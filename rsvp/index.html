@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSVP, Véronique &amp; Grant</title>
+<meta name="description" content="Let us know if you can make it on June 20, 2027. Please reply by May 20th.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f0ead6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RSVP, Véronique &amp; Grant">
+<meta property="og:description" content="Let us know if you can make it on June 20, 2027. Please reply by May 20th.">
+<meta property="og:image" content="https://www.veroniqueandgrant.com/images/share.jpg">
+<meta property="og:url" content="https://www.veroniqueandgrant.com/rsvp/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/favicon.png" type="image/png">
+<link rel="preload" href="../fonts/hurricane.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/forum.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="rsvp-page">
+<header class="top inner solid">
+  <div class="wrap">
+    <a class="mark" href="../">Véronique &amp; Grant</a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="../#plan">Event plan</a></li>
+        <li><a href="../#here">Getting here</a></li>
+        <li><a href="../#stay">Hotel</a></li>
+        <li><a href="../#explore">Things to do</a></li>
+        <li><a href="../#honeymoon">Registry</a></li>
+        <li><a class="btn" href="../rsvp/" aria-current="page">RSVP</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <h1><i>the</i> RSVP</h1>
+  <p class="lead" id="due">Please reply by May 20th.</p>
+
+  <form class="step" id="find" novalidate>
+    <label class="big" for="name">Your first and last name</label>
+    <div class="ask">
+      <input type="text" id="name" name="name" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="80" required aria-describedby="find-err">
+      <button class="btn" type="submit">Find my invitation</button>
+    </div>
+    <p class="err" id="find-err" role="alert"></p>
+    <p style="margin-top:1rem">One person can reply for everyone on the invitation.</p>
+  </form>
+
+  <form class="step" id="party" hidden novalidate>
+    <p class="lead" id="hello" tabindex="-1"></p>
+    <div id="guests" style="margin-top:1.6rem"></div>
+    <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <div class="send">
+      <button class="btn" type="submit">Send our RSVP</button>
+      <button class="link" type="button" id="back">That’s not me</button>
+    </div>
+    <p class="err" id="party-err" role="alert"></p>
+  </form>
+
+  <section class="step done" id="done" hidden>
+    <h2 id="thanks" tabindex="-1"></h2>
+    <ul id="summary"></ul>
+    <p id="after"></p>
+    <p style="margin-top:1.6rem"><a href="../#plan">See the event plan</a> &nbsp; <a href="../wedding.ics" download>Add it to your calendar</a> &nbsp; <button class="link" type="button" id="edit">Change our reply</button></p>
+  </section>
+
+  <p class="note" id="closed" hidden>RSVPs aren’t open just yet. Please check back soon.</p>
+</main>
+<div class="land" aria-hidden="true">
+  <img class="far" src="../images/panorama-small.webp" width="2400" height="525" alt="">
+  <img class="near" src="../images/panorama-small-front.webp" width="2400" height="126" alt="">
+</div>
+<script src="../js/config.js"></script>
+<script src="../js/site.js"></script>
+<script src="../js/rsvp.js"></script>
+</body>
+</html>
