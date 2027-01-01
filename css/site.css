@@ -10,7 +10,7 @@
 }
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:4.5rem;-webkit-text-size-adjust:100%}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:4.5rem;-webkit-text-size-adjust:100%}
 body{background:var(--cream);color:var(--plum);font:400 1.1875rem/1.6 "Alegreya Sans",sans-serif;overflow-x:hidden}
 img,svg{display:block;max-width:100%}
 img{height:auto}
@@ -64,18 +64,15 @@ a:hover{color:var(--violet)}
 .hero>*:not(.land){position:relative;z-index:2}
 .land{--h:max(54svh,26vw);position:absolute;inset:auto 0 0;height:var(--h);pointer-events:none;
   -webkit-mask:linear-gradient(to top,#000 40%,transparent 62%) 0 100%/100% 260% no-repeat;mask:linear-gradient(to top,#000 40%,transparent 62%) 0 100%/100% 260% no-repeat;animation:wash 3.2s .15s cubic-bezier(.3,.1,.2,1) both}
-.land img{position:absolute;left:0;bottom:0;max-width:none;width:auto;height:100%;will-change:transform}
-.land .far{animation:drift 95s ease-in-out infinite alternate}
-.land .near{height:24%;bottom:-1%;animation:drift-near 95s ease-in-out infinite alternate}
+.land img{position:absolute;left:0;bottom:0;max-width:none;width:auto;height:100%}
 @keyframes wash{from{-webkit-mask-position:0 0;mask-position:0 0;opacity:.2}to{-webkit-mask-position:0 100%;mask-position:0 100%;opacity:1}}
-@keyframes drift{to{transform:translate3d(-9%,0,0)}}
-@keyframes drift-near{to{transform:translate3d(-11.5%,0,0)}}
 .rise{animation:rise 1.4s cubic-bezier(.2,.7,.2,1) both}.r2{animation-delay:.25s}.r3{animation-delay:.5s}.r4{animation-delay:.75s}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}
 @media(max-width:640px){
   .hero h1 span{display:block}.hero h1 small{display:block;margin:.55em 0 .1em;font-size:.24em}
   .hero h1{font-size:clamp(4.8rem,min(26vw,14.5svh),7.5rem);line-height:.74}
-  .land{--h:46svh}
+  /* on phones the landscape sits under the button and fills what's left, so nothing covers Smith Rock */
+  .hero .land{position:relative;inset:auto;height:auto;flex:1 0 15rem;align-self:stretch;margin:.9rem calc(var(--gutter)*-1) 0}
 }
 
 /* welcome */
@@ -127,7 +124,7 @@ a:hover{color:var(--violet)}
 .wide img{position:absolute;left:0;top:-9%;width:100%;height:118%;object-fit:cover;will-change:transform}
 
 /* good to know */
-.know{background:var(--lavender-wash);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr)}
+.know{overflow:hidden;overflow:clip;background:var(--lavender-wash);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr)}
 .know .photo{position:relative;overflow:hidden;min-height:20rem}
 .know .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%}
 .know .body{padding:var(--room) var(--gutter);position:relative}
