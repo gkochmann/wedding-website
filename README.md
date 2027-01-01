@@ -5,6 +5,7 @@ Plain HTML, CSS and JavaScript with no build step. Anything merged to `main` goe
 - `index.html`: the main page
 - `rsvp/index.html`: the RSVP page, at veroniqueandgrant.com/rsvp (add `?demo` to try it with the name "Alex Example"; nothing is saved)
 - `js/config.js`: the three links you may need to change (RSVP service, hotel booking, honeymoon fund)
+- When you change a file in `css/` or `js/`, raise the `?v=` number next to it in both HTML pages, so phones don't keep using the old copy
 - `wedding.ics`: the calendar file
 - `apps-script/Code.gs`: the RSVP service that runs inside the Google Sheet
 - `tests/`: run with `node --test tests/rsvp.test.js`
