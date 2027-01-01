@@ -40,8 +40,7 @@
 
   function build() {
     var replied = guests.some(function (g) { return g.attending !== null; });
-    id('hello').textContent = replied ? 'We already have a reply from you. Change anything you need to and send it again.'
-      : guests.length > 1 ? 'We found your party. Let us know who’s coming on Sunday, June 20th.' : 'We found you. Will you be there on Sunday, June 20th?';
+    id('hello').textContent = replied ? 'We already have your reply. You can change it here.' : 'Will you be there on Sunday, June 20th?';
     sendBtn.textContent = guests.length > 1 ? 'Send our RSVP' : 'Send my RSVP';
     var box = id('guests'); box.textContent = '';
     guests.forEach(function (g) {
@@ -61,7 +60,7 @@
         var p = el('input', { type: 'text', id: 'p' + g.id, maxlength: 80, autocomplete: 'off' }); p.value = g.plusOneName || ''; inner.appendChild(p);
       }
       inner.appendChild(el('label', { 'for': 'd' + g.id }, 'Allergies or dietary restrictions'));
-      var d = el('input', { type: 'text', id: 'd' + g.id, maxlength: 300, autocomplete: 'off', placeholder: g.hasDietary ? 'We have your note. Type here to replace it.' : 'Leave blank if none' });
+      var d = el('input', { type: 'text', id: 'd' + g.id, maxlength: 300, autocomplete: 'off', placeholder: g.hasDietary ? 'We have your note. Type here to replace it.' : '' });
       inner.appendChild(d); more.appendChild(inner); f.appendChild(more); box.appendChild(f);
     });
   }
@@ -93,7 +92,7 @@
     var yes = replies.filter(function (r) { return r.attending === 'yes'; }).length, ul = id('summary'); ul.textContent = '';
     replies.forEach(function (r) { ul.appendChild(el('li', {}, (r.plusOneName || (guests[replies.indexOf(r)].plusOne ? 'Your plus one' : r.name)) + (r.attending === 'yes' ? ' will be there' : ' can’t make it'))); });
     id('thanks').textContent = yes ? 'See you in the lavender!' : 'We’ll miss you';
-    id('after').textContent = yes ? 'Your RSVP is in. If anything changes before May 20th, come back here and update it.' : 'Thank you for letting us know. If your plans change before May 20th, come back here and update your reply.';
+    id('after').textContent = yes ? 'Your RSVP is in.' : 'Thank you for letting us know.';
     show(done); id('thanks').focus({ preventScroll: true }); scrollTo(0, 0);
   }
   id('back').addEventListener('click', function () { show(find); id('name').value = ''; id('name').focus(); });
